@@ -15,7 +15,6 @@
 *** link:guides-auth-jwt[Auth JWT Module]
 *** link:guides-swagger[Swagger]
 *** link:guides-typeorm[TypeORM]
-*** link:guides-entities[Entities]
 *** link:guides-serializer[Serializer]
 *** link:guides-validation[Validation]
 *** link:guides-logger[Logger]
