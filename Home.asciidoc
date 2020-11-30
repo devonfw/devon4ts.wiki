@@ -29,7 +29,6 @@ toc::[]
 == Guides
 
 - link:guides-key-principles[Key Principles]
-- link:guides-cli[devon4node CLI]
 - link:guides-code-generation[Code Generation]
 - link:guides-coding-conventions[Coding Conventions]
 - link:guides-dependency-injection[Dependency Injection]
@@ -42,6 +41,7 @@ toc::[]
 - link:guides-logger[Logger]
 - link:guides-mailer[Mailer Module]
 - link:guides-eslint-sonarqube-config[ESLint SonarQube Configuration]
+- link:guides-graphql[GraphQL]
 
 == devon4node applications
 
